@@ -1,0 +1,20 @@
+{
+  "name": "msgspec",
+  "package": "msgspec",
+  "version": "1.0.0",
+  "title": "مكتبة msgspec — تسلسل JSON سريع جدا للغة APL",
+  "description": "تسلسل JSON سريع جدا. كلمات عربية للغة APL تلف حزمة msgspec.",
+  "entry": "msgspec_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "msgspec"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "msgspec"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-msgspec"
+}
